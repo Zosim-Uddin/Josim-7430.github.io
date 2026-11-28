@@ -46,7 +46,13 @@
         }
 
         .post h2 {
-            font-size: 24px;
+            font-size: clamp(1.55rem, 4vw, 2rem);
+            line-height: 1.2;
+        }
+
+        .post h3 {
+            font-size: 1.1rem;
+            line-height: 1.35;
         }
 
         .post p {
@@ -104,6 +110,7 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="#">Blogs</a></li>
             <li><a href="#cybersecurity-journey">Cybersecurity Journey</a></li>
+            <li><a href="#bug-bounty-ai">Bug Bounty in the AI Era</a></li>
             <li><a href="index.html#about">About Me</a></li>
             <li><a href="index.html#interests">Interests</a></li>
             <li><a href="index.html#vision">My Vision</a></li>
@@ -112,6 +119,39 @@
     </nav>
 
     <div class="container">
+        <article class="post" id="bug-bounty-ai" aria-labelledby="bug-bounty-title">
+            <div class="container">
+                <div class="post">
+                    <h2 id="bug-bounty-title">My Bug Bounty Plan in the Age of AI</h2>
+                    <p>AI can explain a codebase, summarize a policy, and critique a report in seconds. That changes how I can study, but it doesn’t answer the questions a program owner cares about. Was the work authorized? Is the finding supported by evidence? What would fixing it change? My goal is to become the kind of researcher whose answers hold up under review.</p>
+                </div>
+                <div class="post">
+                    <h3>Months 1–3 · Build the foundations</h3>
+                    <p>I’ll build a small web app with accounts and private records. Each week I’ll pick one feature, write down who should be allowed to use it, and check that the code and tests enforce that rule. I’ll start with HTTP, sessions, authentication, and authorization. By the end of this phase, I want three short write-ups that explain an expected security property, how the app enforces it, and how I verified the fix for a defect in my own code.</p>
+                </div>
+                <div class="post">
+                    <h3>Months 4–6 · Learn how programs work</h3>
+                    <p>I’ll start with one program and read its scope, exclusions, data-handling rules, and disclosure policy. I’ll record which assets and activities are authorized and ask the program when the rules are unclear. I’ll practice report writing with my own app and public disclosures. Each practice report will state the expected behavior, summarize the evidence, explain the impact in plain language, and identify what remains uncertain.</p>
+                </div>
+                <div class="post">
+                    <h3>Months 7–12 · Get good at one area</h3>
+                    <p>I’ll focus on web application authorization because it builds on the questions I already ask about users, roles, and data. I’ll keep a weekly schedule with separate time for study, lab work, and reviewing feedback. Once a month I’ll read a publicly disclosed report and write down what made its impact clear. I’ll submit only through the program’s designated channel when I have a supported finding and permission to report it.</p>
+                </div>
+                <div class="post">
+                    <h3>Use AI as a reviewer</h3>
+                    <p>I’ll use AI to quiz me, explain documentation, critique sanitized drafts, and suggest defensive tests for my own code. I’ll independently verify its claims and keep private program material, credentials, and user data out of AI prompts. I’ll keep program decisions, evidence review, and submissions under my control.</p>
+                </div>
+                <div class="post">
+                    <h3>Year 2 and beyond · Earn trust over time</h3>
+                    <p>I’ll judge progress by the quality of my evidence and the feedback I get from triage. I’ll review accepted reports, duplicates, and reports closed for scope or insufficient evidence. Each quarter I’ll choose one concrete improvement, such as clearer impact or more precise documentation. Where disclosure is permitted, I’ll build a public record of write-ups. My long-term goal is to be trusted with harder work because my reports are careful, clear, and useful.</p>
+                </div>
+                <div class="post">
+                    <h3>In Conclusion</h3>
+                    <p>My first milestone is a consistent study schedule and a few solid practice reports. After that I’ll measure progress through feedback, documented improvements, and the quality of the work I can show. Rankings and payouts can tell me something later. The part I control now is whether each week produces something I can explain and verify.</p>
+                </div>
+            </div>
+        </article>
+
         <article class="post" id="cybersecurity-journey" aria-labelledby="cybersecurity-title">
             <div class="container">
                 <div class="post">
@@ -119,19 +159,18 @@
                     <p>When I was studying Computer Science and Engineering, I wanted to understand what happens after I press Enter in a browser. How does my computer find the right server? How does the reply get back to me? Those questions led me to networking and gave me a starting point for learning cybersecurity.</p>
                 </div>
                 <div class="post">
-                    <h2>Networking Gave Me a Starting Point</h2>
+                    <h3>Networking Gave Me a Starting Point</h3>
                     <p>CCNA training introduced me to routing, switching, and subnetting. The harder part was putting those ideas together. If a browser cannot reach a site, I now think through the path step by step. Can the computer resolve the name? Does it have a route? Could a firewall be dropping the connection?</p>
                 </div>
                 <div class="post">
-                    <h2>Windows and Kali Linux Made It Practical</h2>
+                    <h3>Windows and Kali Linux Made It Practical</h3>
                     <p>In Windows, I studied how to connect a process creation event with the activity around it. In Kali Linux, I worked through permissions, services, and hardening. A question I like to ask in a lab is what evidence I should expect to see after changing one setting. Writing down that prediction gives me something concrete to check.</p>
                 </div>
-                <div class="post">
-                    <h2>Python Helped Me Think in Timelines</h2>
+                    <h3>Python Helped Me Think in Timelines</h3>
                     <p>My Python for Cybersecurity coursework gave me a way to compare records that would be tedious to sort by hand. Take a series of failed sign-ins followed by a successful one. Putting the events in order helps me see the pattern. Checking the account, source address, and surrounding activity helps me decide what the pattern might mean.</p>
                 </div>
                 <div class="post">
-                    <h2>In Conclusion</h2>
+                    <h3>In Conclusion</h3>
                     <p>I’ve had stretches where I spent more time saving study PDFs and planning courses than practicing. The hardest part is returning to the same exercise when I get stuck. As I work toward a career in defensive cybersecurity, I want to get better at showing my work so another person can follow the evidence and see where I’m still uncertain. I’ve put examples of the topics I’m practicing in <a href="https://zosim-uddin.github.io/portfolio/#labs">my cybersecurity portfolio</a>.</p>
                 </div>
                 <div class="quote">
@@ -150,27 +189,27 @@
                 </div>
             
                 <div class="post">
-                    <h2>The Multifunctional Bangla Dictionary</h2>
+                    <h3>The Multifunctional Bangla Dictionary</h3>
                     <p>My journey began with the Bangla Dictionary Multifunctional app, and it quickly became my first and most trusted resource. This app was a Swiss Army knife for language learners like me. What set it apart was its multifunctionality. It was not just a dictionary; it was an entire language toolkit.</p>
                     <p>One of my favorite features was the ability to save unfamiliar or confusing words to my history. These words would then find a place in my "favorites" section. Every night, I would review the day's harvested words and jot them down in my notebook. As I learned these words, I would remove them from my favorites, marking a small victory in my language journey.</p>
                 </div>
             
                 <div class="post">
-                    <h2>The U-Dictionary: A Treasure Trove of Knowledge</h2>
+                    <h3>The U-Dictionary: A Treasure Trove of Knowledge</h3>
                     <p>The U-Dictionary was my second-in-command in the realm of language learning. What made it special was its dual-database feature. It housed the definitions from both Collins and WordNet, giving me a broader understanding of words and their nuances.</p>
                     <p>One intriguing aspect of the U-Dictionary was its dual spelling system. It allowed me to explore both American and British English spellings. This feature was not only informative but also fascinating. I could compare these spelling variations and understand the subtle differences between them.</p>
                     <p>But the real magic of U-Dictionary lay in its pronunciation. It had a built-in voice recording system. I could record my voice pronouncing words and compare them with the app's native pronunciation. This feature helped me fine-tune my accent and pronunciation. Additionally, U-Dictionary offered a variety of engaging features that made my language-learning journey enjoyable.</p>
                 </div>
             
                 <div class="post">
-                    <h2>Google Translate: The Reliable Companion</h2>
+                    <h3>Google Translate: The Reliable Companion</h3>
                     <p>Last but not least, Google Translate was my reliable companion throughout this journey. What I loved about Google Translate was its simplicity and ease of use. It was like that wise old friend who had an answer to every question.</p>
                     <p>Google Translate has its database of word definitions, and its explanations were often straightforward and easy to grasp. When other resources failed me, Google Translate stepped in to clarify things. It was particularly helpful when I encountered complex sentences or idiomatic expressions.</p>
                     <p>Sometimes, my initial choice of words wasn't quite on the mark, and that's where Google Translate's suggestions came in handy. It provided alternative words and phrases, enriching my vocabulary.</p>
                 </div>
             
                 <div class="post">
-                    <h2>In Conclusion</h2>
+                    <h3>In Conclusion</h3>
                     <p>My journey to English proficiency was a testament to the power of digital tools. These dictionaries on my Android device became my mentors, guiding me through the intricate world of the English language.</p>
                     <p>I hope my journey inspires you on your path to language mastery. Learning a new language is an adventure, and with the right tools and determination, you can achieve your goals. Happy learning!</p>
                 </div>
