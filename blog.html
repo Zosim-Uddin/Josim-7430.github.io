@@ -97,6 +97,29 @@
             color: #fff;
             font-weight: bold;
         }
+    
+        * { box-sizing: border-box; }
+        header h1 { font-size: clamp(1.65rem, 5vw, 2.125rem); }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: .25rem 1rem;
+            margin: 0 auto;
+            padding: .55rem 1rem;
+            max-width: 800px;
+        }
+        nav ul li { display: block; margin: 0; }
+        nav ul li a { display: grid; place-items: center; min-height: 44px; }
+        body > .container { width: min(800px, calc(100% - 2rem)); }
+        .container .container { margin: 0; padding: 0; box-shadow: none; }
+        .post { margin-bottom: 1.6rem; padding-bottom: 1rem; overflow-wrap: anywhere; }
+        img { max-width: 100%; height: auto; }
+        @media (max-width: 480px) {
+            body > .container { width: calc(100% - 1rem); padding: 1rem; }
+            nav ul { gap: 0 .8rem; }
+            nav ul li a { font-size: .9rem; }
+        }
     </style>
 </head>
 <body>
@@ -126,46 +149,6 @@
                     <p>AI can explain a codebase, summarize a policy, and critique a report in seconds. That changes how I can study, but it doesn’t answer the questions a program owner cares about. Was the work authorized? Is the finding supported by evidence? What would fixing it change? My goal is to become the kind of researcher whose answers hold up under review.</p>
                 </div>
                 <div class="post">
-                    <h3>Months 1–3 · Build the foundations</h3>
-                    <p>I’ll build a small web app with accounts and private records. Each week I’ll pick one feature, write down who should be allowed to use it, and check that the code and tests enforce that rule. I’ll start with HTTP, sessions, authentication, and authorization. By the end of this phase, I want three short write-ups that explain an expected security property, how the app enforces it, and how I verified the fix for a defect in my own code.</p>
-                </div>
-                <div class="post">
-                    <h3>Months 4–6 · Learn how programs work</h3>
-                    <p>I’ll start with one program and read its scope, exclusions, data-handling rules, and disclosure policy. I’ll record which assets and activities are authorized and ask the program when the rules are unclear. I’ll practice report writing with my own app and public disclosures. Each practice report will state the expected behavior, summarize the evidence, explain the impact in plain language, and identify what remains uncertain.</p>
-                </div>
-                <div class="post">
-                    <h3>Months 7–12 · Get good at one area</h3>
-                    <p>I’ll focus on web application authorization because it builds on the questions I already ask about users, roles, and data. I’ll keep a weekly schedule with separate time for study, lab work, and reviewing feedback. Once a month I’ll read a publicly disclosed report and write down what made its impact clear. I’ll submit only through the program’s designated channel when I have a supported finding and permission to report it.</p>
-                </div>
-                <div class="post">
-                    <h3>Use AI as a reviewer</h3>
-                    <p>I’ll use AI to quiz me, explain documentation, critique sanitized drafts, and suggest defensive tests for my own code. I’ll independently verify its claims and keep private program material, credentials, and user data out of AI prompts. I’ll keep program decisions, evidence review, and submissions under my control.</p>
-                </div>
-                <div class="post">
-                    <h3>Year 2 and beyond · Earn trust over time</h3>
-                    <p>I’ll judge progress by the quality of my evidence and the feedback I get from triage. I’ll review accepted reports, duplicates, and reports closed for scope or insufficient evidence. Each quarter I’ll choose one concrete improvement, such as clearer impact or more precise documentation. Where disclosure is permitted, I’ll build a public record of write-ups. My long-term goal is to be trusted with harder work because my reports are careful, clear, and useful.</p>
-                </div>
-                <div class="post">
-                    <h3>In Conclusion</h3>
-                    <p>My first milestone is a consistent study schedule and a few solid practice reports. After that I’ll measure progress through feedback, documented improvements, and the quality of the work I can show. Rankings and payouts can tell me something later. The part I control now is whether each week produces something I can explain and verify.</p>
-                </div>
-            </div>
-        </article>
-
-        <article class="post" id="cybersecurity-journey" aria-labelledby="cybersecurity-title">
-            <div class="container">
-                <div class="post">
-                    <h2 id="cybersecurity-title">My Cybersecurity Journey: From Networking to Defensive Security</h2>
-                    <p>When I was studying Computer Science and Engineering, I wanted to understand what happens after I press Enter in a browser. How does my computer find the right server? How does the reply get back to me? Those questions led me to networking and gave me a starting point for learning cybersecurity.</p>
-                </div>
-                <div class="post">
-                    <h3>Networking Gave Me a Starting Point</h3>
-                    <p>CCNA training introduced me to routing, switching, and subnetting. The harder part was putting those ideas together. If a browser cannot reach a site, I now think through the path step by step. Can the computer resolve the name? Does it have a route? Could a firewall be dropping the connection?</p>
-                </div>
-                <div class="post">
-                    <h3>Windows and Kali Linux Made It Practical</h3>
-                    <p>In Windows, I studied how to connect a process creation event with the activity around it. In Kali Linux, I worked through permissions, services, and hardening. A question I like to ask in a lab is what evidence I should expect to see after changing one setting. Writing down that prediction gives me something concrete to check.</p>
-                </div>
                     <h3>Python Helped Me Think in Timelines</h3>
                     <p>My Python for Cybersecurity coursework gave me a way to compare records that would be tedious to sort by hand. Take a series of failed sign-ins followed by a successful one. Putting the events in order helps me see the pattern. Checking the account, source address, and surrounding activity helps me decide what the pattern might mean.</p>
                 </div>
